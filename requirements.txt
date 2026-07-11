@@ -1,0 +1,5 @@
+# setuptools pinned - pkg_resources removed in >=72, needed by clip-anytorch
+setuptools<72
+wheel
+schedule
+pygame-ce
