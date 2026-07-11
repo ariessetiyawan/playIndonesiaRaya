@@ -8,8 +8,8 @@ Playing the national anthem of Indonesia at the specified time.
 
 ### 1. Clone the Repository (Optional)
 ```
-git clone https://github.com/YOUR_USERNAME/Auto-Cut-AI.git<br/>
-cd Auto-Cut-AI
+git clone https://github.com/ariessetiyawan/playIndonesiaRaya.git
+cd playIndonesiaRaya
 ```
 ### 2. Set Up the Environment (Optional)
 ```
@@ -42,7 +42,7 @@ python playindoraya.py audio.mp3 08:00
 ## OS Windows
 + ### Auto Run
   ```
-  1. shell:startup<br/>
+  1. shell:startup
   2. type shell:startup
-  3. create shortcut for playindoraya.bat
+  3. create shortcut for playindoraya.py
   ```
