@@ -6,7 +6,7 @@ Playing the national anthem of Indonesia at the specified time.
 + Python 3.10+<br/>
 + git
 
-### 1. Clone the Repository (Optional)
+### 1. Clone the Repository
 ```
 git clone https://github.com/ariessetiyawan/playIndonesiaRaya.git
 cd playIndonesiaRaya
@@ -44,5 +44,5 @@ python playindoraya.py audio.mp3 08:00
   ```
   1. shell:startup
   2. type shell:startup
-  3. create shortcut for playindoraya.py
+  3. create shortcut for playindoraya.bat
   ```
